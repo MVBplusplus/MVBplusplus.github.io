@@ -12,7 +12,7 @@
     <![CDATA[Cast a cold eye on life, on death<br>有关科技，有关自由，有关美。]]>
   </subtitle>
   <title>GeEvan's Blog——我的一张真值表</title>
-  <updated>2026-12-03T05:09:41.372Z</updated>
+  <updated>2026-12-03T11:57:59.792Z</updated>
   <entry>
     <author>
       <name>EvanGe</name>
@@ -30,7 +30,7 @@
       <![CDATA[<p>并非什么妙法，只是一个更本质，更直观，也更有趣的视角。</p>
 <p>先回顾一下叉乘的分配律：</p>
 <p>设三维向量  <strong>a</strong>,<strong>b</strong>,<strong>c</strong></p>
-<p>下证：</p>
+<p>下证(这里以右分配律为例，左分配律是同理的)：</p>
 <p>\[
 \mathbf a\times(\mathbf b+\mathbf c)
 =
@@ -38,7 +38,7 @@
 \]</p>]]>
     </summary>
     <title>从杠杆，右手定则到证明叉乘分配律</title>
-    <updated>2026-12-03T05:09:41.372Z</updated>
+    <updated>2026-12-03T11:57:59.792Z</updated>
   </entry>
   <entry>
     <author>

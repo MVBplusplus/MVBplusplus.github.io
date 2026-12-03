@@ -19,18 +19,18 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"geevanblog.xin","root":"/","images":"/images","scheme":"Mist","darkmode":false,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="并非什么妙法，只是一个更本质，更直观，也更有趣的视角。 先回顾一下叉乘的分配律： 设三维向量  a,b,c 下证： \[ \mathbf a\times(\mathbf b+\mathbf c) &#x3D; \mathbf a\times\mathbf b+\mathbf a\times\mathbf c. \]">
+    <meta name="description" content="并非什么妙法，只是一个更本质，更直观，也更有趣的视角。 先回顾一下叉乘的分配律： 设三维向量  a,b,c 下证(这里以右分配律为例，左分配律是同理的)： \[ \mathbf a\times(\mathbf b+\mathbf c) &#x3D; \mathbf a\times\mathbf b+\mathbf a\times\mathbf c. \]">
 <meta property="og:type" content="article">
 <meta property="og:title" content="从杠杆，右手定则到证明叉乘分配律">
 <meta property="og:url" content="https://geevanblog.xin/2026/12/03/%E4%BB%8E%E6%9D%A0%E6%9D%86%EF%BC%8C%E5%8F%B3%E6%89%8B%E5%AE%9A%E5%88%99%E5%88%B0%E8%AF%81%E6%98%8E%E5%8F%89%E4%B9%98%E5%88%86%E9%85%8D%E5%BE%8B/index.html">
 <meta property="og:site_name" content="GeEvan&#39;s Blog——我的一张真值表">
-<meta property="og:description" content="并非什么妙法，只是一个更本质，更直观，也更有趣的视角。 先回顾一下叉乘的分配律： 设三维向量  a,b,c 下证： \[ \mathbf a\times(\mathbf b+\mathbf c) &#x3D; \mathbf a\times\mathbf b+\mathbf a\times\mathbf c. \]">
+<meta property="og:description" content="并非什么妙法，只是一个更本质，更直观，也更有趣的视角。 先回顾一下叉乘的分配律： 设三维向量  a,b,c 下证(这里以右分配律为例，左分配律是同理的)： \[ \mathbf a\times(\mathbf b+\mathbf c) &#x3D; \mathbf a\times\mathbf b+\mathbf a\times\mathbf c. \]">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://geevanblog.xin/images/%E4%BB%8E%E6%9D%A0%E6%9D%86%EF%BC%8C%E5%8F%B3%E6%89%8B%E5%AE%9A%E5%88%99%E5%88%B0%E8%AF%81%E6%98%8E%E5%8F%89%E4%B9%98%E5%88%86%E9%85%8D%E5%BE%8B/01_decompose.gif">
 <meta property="og:image" content="https://geevanblog.xin/images/%E4%BB%8E%E6%9D%A0%E6%9D%86%EF%BC%8C%E5%8F%B3%E6%89%8B%E5%AE%9A%E5%88%99%E5%88%B0%E8%AF%81%E6%98%8E%E5%8F%89%E4%B9%98%E5%88%86%E9%85%8D%E5%BE%8B/02_rotate_scale.gif">
 <meta property="og:image" content="https://geevanblog.xin/images/%E4%BB%8E%E6%9D%A0%E6%9D%86%EF%BC%8C%E5%8F%B3%E6%89%8B%E5%AE%9A%E5%88%99%E5%88%B0%E8%AF%81%E6%98%8E%E5%8F%89%E4%B9%98%E5%88%86%E9%85%8D%E5%BE%8B/03_linearity.gif">
 <meta property="article:published_time" content="2026-12-03T05:09:01.000Z">
-<meta property="article:modified_time" content="2026-12-03T05:09:41.372Z">
+<meta property="article:modified_time" content="2026-12-03T11:57:59.792Z">
 <meta property="article:author" content="EvanGe">
 <meta property="article:tag" content="叉乘">
 <meta property="article:tag" content="右手定则">
@@ -278,7 +278,7 @@
       <span class="post-meta-item-text">发表于</span>
       
 
-      <time title="创建时间：2026-12-03 13:09:01 / 修改时间：13:09:41" itemprop="dateCreated datePublished" datetime="2026-12-03T13:09:01+08:00">2026-12-03</time>
+      <time title="创建时间：2026-12-03 13:09:01 / 修改时间：19:57:59" itemprop="dateCreated datePublished" datetime="2026-12-03T13:09:01+08:00">2026-12-03</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -309,7 +309,7 @@
     <div class="post-body" itemprop="articleBody"><p>并非什么妙法，只是一个更本质，更直观，也更有趣的视角。</p>
 <p>先回顾一下叉乘的分配律：</p>
 <p>设三维向量  <strong>a</strong>,<strong>b</strong>,<strong>c</strong></p>
-<p>下证：</p>
+<p>下证(这里以右分配律为例，左分配律是同理的)：</p>
 <p>\[
 \mathbf a\times(\mathbf b+\mathbf c)
 =
@@ -338,12 +338,11 @@ T(a\mathbf{u}+b\mathbf{v}) = T(a\mathbf{u}) + T(b\mathbf{v}) = aT(\mathbf{u}) + 
 <p>考虑证明（固定一个因子时）叉乘是一个线性变换。</p>
 <p>先固定一个向量<strong>a</strong> ，任取一个向量 <strong>x</strong>，考虑映射</p>
 <p>$$
-L 
-a
-​
- (x)=a×x.
+
+   L_{\mathbf a}(\mathbf x)=\mathbf a\times\mathbf x.
+   
 $$</p>
-<p>一个很自然的想法，中学二年级我们就学过杠杆的力臂的概念，而且我们知道本质是力矩，而力矩正是用叉乘定义的：M&#x3D;F×L</p>
+<p>一个很自然的想法，中学二年级我们就学过杠杆的力臂的概念，而且我们知道本质是力矩，而力矩正是用叉乘定义的：\(M=L\times F\)</p>
 <p>力臂的定义就是<strong>支点到力的作用线的垂直距离</strong>。也就是说只有垂直于力的方向的 $L_⊥$才是有用的！</p>
 <p>同理，<strong>第一步</strong>，先分解向量 <strong>x</strong> 为平行于 <strong>a</strong> 和垂直于 <strong>a</strong> 的两部分：</p>
 <p>$$
@@ -357,7 +356,7 @@ $$</p>
 <p>$$
 |\mathbf{x}|\sin\langle \mathbf{a}, \mathbf{x}\rangle=|x_⊥|
 $$</p>
-<p>所以只有垂直部分有用是很自然的（实际上等价于面积的剪切不变性，看下面的演示动图也很好理解这一点，如果你知道叉乘能表示面积的话）</p>
+<p>而且\(a\times x\) 与 \(a\times x_\perp\) 同向,所以只有垂直部分有用是很自然的（实际上等价于面积的剪切不变性，看下面的演示动图也很好理解这一点，如果你知道叉乘能表示面积的话）</p>
 <p><img src="/images/%E4%BB%8E%E6%9D%A0%E6%9D%86%EF%BC%8C%E5%8F%B3%E6%89%8B%E5%AE%9A%E5%88%99%E5%88%B0%E8%AF%81%E6%98%8E%E5%8F%89%E4%B9%98%E5%88%86%E9%85%8D%E5%BE%8B/01_decompose.gif"></p>
 <blockquote>
 <p>金色箭头是固定的 <strong>a</strong>，带网格的椭圆是垂直于 <strong>a</strong> 的平面；青色的 <strong>x</strong> 被两条虚线投影线拆成沿 <strong>a</strong> 的 <strong>x∥</strong> 和落在平面里的 <strong>x⊥</strong>。虚线围出的那个平行四边形，其实已经把”分解”这件事画完了</p>
@@ -392,7 +391,7 @@ $$</p>
 <p>动画含义：绿 <strong>b</strong>、紫 <strong>c</strong>、白 <strong>b+c</strong> 先构成一个平行四边形，然后<strong>三个向量走完全同一套</strong> P → J → ×|a|：投影虚线落到平面、整体转 90°（弧上标 90°）、整体放大 \(|\mathbf a|\)，颜色统一变成玫红，得到 <strong>a×b、a×c、a×(b+c)</strong>。关键是转完、放大完，它<strong>仍然是一个平行四边形</strong>——灰色虚线特意留着原来的形状作对照。底部先亮 \(T(\mathbf b+\mathbf c)=T(\mathbf b)+T(\mathbf c)\)，再落到 \( \mathbf a\times(\mathbf b+\mathbf c)=\mathbf a\times\mathbf b+\mathbf a\times\mathbf c\)。</p>
 </blockquote>
 <p>所以，分配律并非坐标算出来的一个巧合，实际上不过是投影 → 转 90° → 拉伸 \(|\mathbf a|\) 倍的一个无聊的线性性质罢了。</p>
-<p>一个Takeaway就是我们在不确定叉乘是否有分配律时，只要想一想我们在使用右手定则时，是不是就是在线性变换即可。</p>
+<p>一个Takeaway就是我们在不确定叉乘是否有分配律时，只要想一想我们在使用右手定则时，其实就是在线性变换即可。</p>
 
     </div>
 
