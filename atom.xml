@@ -12,7 +12,26 @@
     <![CDATA[Cast a cold eye on life, on death<br>有关科技，有关自由，有关美。]]>
   </subtitle>
   <title>GeEvan's Blog——我的一张真值表</title>
-  <updated>2026-12-03T11:57:59.792Z</updated>
+  <updated>2026-12-11T09:06:07.644Z</updated>
+  <entry>
+    <author>
+      <name>EvanGe</name>
+    </author>
+    <category term="数学" scheme="https://geevanblog.xin/categories/%E6%95%B0%E5%AD%A6/"/>
+    <category term="线性代数 矩阵 特征值 推荐系统 余弦相似度" scheme="https://geevanblog.xin/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0-%E7%9F%A9%E9%98%B5-%E7%89%B9%E5%BE%81%E5%80%BC-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F-%E4%BD%99%E5%BC%A6%E7%9B%B8%E4%BC%BC%E5%BA%A6/"/>
+    <id>https://geevanblog.xin/2026/12/11/U5%E8%A6%81%E6%88%91%E6%8E%A8%E8%8D%90%E7%94%B5%E5%BD%B1%EF%BC%9F%E8%BF%99%E4%B8%8B%E4%B8%8D%E5%BE%97%E4%B8%8D%E5%AD%A6%E7%BA%BF%E4%BB%A3%E4%BA%86/</id>
+    <link href="https://geevanblog.xin/2026/12/11/U5%E8%A6%81%E6%88%91%E6%8E%A8%E8%8D%90%E7%94%B5%E5%BD%B1%EF%BC%9F%E8%BF%99%E4%B8%8B%E4%B8%8D%E5%BE%97%E4%B8%8D%E5%AD%A6%E7%BA%BF%E4%BB%A3%E4%BA%86/"/>
+    <published>2026-12-11T09:05:02.000Z</published>
+    <summary>
+      <![CDATA[<p>U5 是哪位？且听下文分解。</p>
+<p>现实世界中的数据往往是批量出现的，也就是说可以表示为一个存储了很多数字的向量，一个向量组进而按行（列）排列组成一个矩阵，处理数据时需要对向量或矩阵进行计算和变换——而这正是线性代数所研究的内容。线性代数提供了批量处理数据和计算的数学工具，它把逐次计算变成矩阵运算，使开发者容易设计算法进行处理。</p>
+<p>以手机软件里常见的推荐系统为例子，我们以程序设计的角度，来解释线性代数在其中的基础应用。</p>
+<p>想实现为电影评分软件的用户推荐电影，可以分为两步：<strong>采用合适的数据结构来组织和存储数据</strong> 、<strong>采用合适的算法来处理数据</strong>。</p>
+<h3 id="存储数据：用户-物品评分矩阵R"><a href="#存储数据：用户-物品评分矩阵R" class="headerlink" title="存储数据：用户-物品评分矩阵R"></a>存储数据：用户-物品评分矩阵R</h3>]]>
+    </summary>
+    <title>U5要我推荐电影？这下不得不学线代了</title>
+    <updated>2026-12-11T09:06:07.644Z</updated>
+  </entry>
   <entry>
     <author>
       <name>EvanGe</name>
@@ -30,7 +49,12 @@
       <![CDATA[<p>并非什么妙法，只是一个更本质，更直观，也更有趣的视角。</p>
 <p>先回顾一下叉乘的分配律：</p>
 <p>设三维向量  <strong>a</strong>,<strong>b</strong>,<strong>c</strong></p>
-<p>下证(这里以右分配律为]]>
+<p>下证(这里以右分配律为例，左分配律是同理的)：</p>
+<p>\[
+\mathbf a\times(\mathbf b+\mathbf c)
+=
+\mathbf a\times\mathbf b+\mathbf a\times\mathbf c.
+\]</p>]]>
     </summary>
     <title>从杠杆，右手定则到证明叉乘分配律</title>
     <updated>2026-12-03T11:57:59.792Z</updated>
@@ -47,7 +71,10 @@
     <published>2026-11-29T03:11:09.000Z</published>
     <summary>
       <![CDATA[<p>常见内网上github的方法有改host，使用镜像站（或自动代理的浏览器扩展），还有一些加速软件如fastgithub,Fetch Github Hosts等等。但笔者亲身尝试过后，发现要么就是没有效果，要么是非常不稳定时好时坏。</p>
-<p>那么要没有加速器可以把改ho]]>
+<p>那么要没有加速器可以把改host，镜像代理，还有fastgithub类似的github直连加速（好像是什么SNI修改，不太了解）结合在一块动态地进行加速呢？</p>
+<p>有的，DevSidecar：开发者边车，命名取自service-mesh的service-sidecar，意为为开发者打辅助的边车工具通过本地代理的方式将https请求代理到一些国内的加速通道上。</p>
+<p>不废话了</p>
+<p>下载链接：<a href="https://gitcode.com/JiaYinTianYu/devsidecar-releases/releases/v2.3.5">AtomGit - 全球开发者的开源社区,开源代码托管平台</a></p>]]>
     </summary>
     <title>最佳内网上github方法DevSidecar</title>
     <updated>2026-11-29T03:11:46.139Z</updated>
@@ -65,7 +92,11 @@
     <link href="https://geevanblog.xin/2026/11/07/%E6%98%8E%E6%98%8E%E6%98%AF%E6%80%AA%E7%89%A9%E2%80%A6%E2%80%A6/"/>
     <published>2026-11-07T06:03:00.000Z</published>
     <summary>
-      <![CDATA[<p>FBI WARNING：为了分析的深度性，本文将不可避免地涉及《沙耶之歌》、《妖精的旋律》、《寄生兽》、《恶魔人crybaby》、《进击的巨人》等作品的重要情节剧透。当然啦，如果你能开认知滤网，将“《XX》”后面内容自动过滤，或者你记忆力并不过强，我相信未来你在观看这些作品]]>
+      <![CDATA[<p>FBI WARNING：为了分析的深度性，本文将不可避免地涉及《沙耶之歌》、《妖精的旋律》、《寄生兽》、《恶魔人crybaby》、《进击的巨人》等作品的重要情节剧透。当然啦，如果你能开认知滤网，将“《XX》”后面内容自动过滤，或者你记忆力并不过强，我相信未来你在观看这些作品时也会收获良好的体验。其次，文章由笔者完成的只是一部分，你的思考才让这篇文章完整。<del>还有这其实不是一篇讲沙耶之歌的文章</del></p>
+<p>为了发挥开头设问，吸引读者的作用，我一进来就发现<strong>三个问题</strong>——</p>
+<p><strong>如果有一天你与一位温柔美丽的少女&#x2F;年相遇了，但在某些时刻，你发现她会化身可怕的怪物，你会怎么做呢？</strong></p>
+<p><strong>如果前问对你而言还是太具奇幻色彩了，那么就想象你身边那个最亲密最信赖的人，突然发生了病理性变化，化为了对社会有威胁的异己，你这时候会怎么对待他呢？</strong></p>
+<p><strong>如果有一天你就是那个怪物，但你内心的良知并未丧失，你会希望这个世界怎么对待你？你又会怎么对待这个世界呢？</strong></p>]]>
     </summary>
     <title>明明是怪物，在我眼中却是…？</title>
     <updated>2026-11-21T04:23:51.971Z</updated>
@@ -102,7 +133,17 @@
     <summary>
       <![CDATA[<h2 id="基本变量"><a href="#基本变量" class="headerlink" title="基本变量"></a>基本变量</h2><ul>
 <li><code>dfn[u]</code>：搜索时间戳（DFS 序）</li>
-<li><code>low[u]</]]>
+<li><code>low[u]</code>：能回溯到的最早时间戳</li>
+</ul>
+<p><code>low[u]</code> 的更新：</p>
+<ol>
+<li>初始化：<code>low[u] = dfn[u]</code></li>
+<li>树边 <code>u → v</code>（<code>u = fa(v)</code>）：回溯时更新，<code>low[v]</code> 已知<br><code>low[u] = min(low[u], low[v])</code></li>
+<li>非树边 <code>(u, v) ∉ dfs_tree</code>：<br><code>low[u] = min(low[u], dfn[v])</code></li>
+</ol>
+<blockquote>
+<p><strong>以下内容注重算法和代码，基本概念定义请自行搜索了解。</strong></p>
+</blockquote>]]>
     </summary>
     <title>Tarjan大家族</title>
     <updated>2026-10-31T04:23:50.983Z</updated>
@@ -116,7 +157,9 @@
     <published>2026-10-24T15:47:09.000Z</published>
     <summary>
       <![CDATA[<h2 id="What"><a href="#What" class="headerlink" title="What?"></a>What?</h2><p>   Hi~ 朋友ヾ(•ω•&#96;)o</p>
-<p>   如你所见，这是一个博客网站，内容源于个人思考（保证内容不]]>
+<p>   如你所见，这是一个博客网站，内容源于个人思考（保证内容不会完全由 AI 生成）。</p>
+<p>  具体将包括一些<del>无技术含量</del>的技术内容和学习笔记，一些<del>日本动画片</del>文艺作品的鉴赏、杂谈与评价，一些数学计算机等各领域神秘有趣  的小 research&#x2F;skill，一些关于 zz、社会生活的观点见解，再加上我脑海里各种疯狂的想法(anything)（阅读这个博客，你就会知道，当三次元的 GeEvan 带着仿佛刚完春运的传奇机长般空洞的眼神经过你时，他的大脑正在发生什么变化……）</p>
+<p>   总之这是一个多元内容的博客，不是单纯让人Orz的题解分享&#x2F;技术分享博客。</p>]]>
     </summary>
     <title>关于这个博客——what,why,how</title>
     <updated>2026-10-24T15:47:09.701Z</updated>
